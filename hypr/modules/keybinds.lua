@@ -91,13 +91,23 @@ end
 -- Special workspace (scratchpad)
 
 hl.bind(
-    mainMod .. " + S",
+    mainMod .. "+ ALT + S",
     hl.dsp.workspace.toggle_special("magic")
 )
 
 hl.bind(
-    mainMod .. " + SHIFT + S",
+    mainMod .. " + ALT + SHIFT + S",
     hl.dsp.window.move({ workspace = "special:magic" })
+)
+
+hl.bind(
+    mainMod .. "+ ALT + M",
+    hl.dsp.workspace.toggle_special("music")
+)
+
+hl.bind(
+    mainMod .. " + ALT + SHIFT + M",
+    hl.dsp.window.move({ workspace = "special:music" })
 )
 
 -- Scroll through existing workspaces
@@ -135,13 +145,13 @@ hl.bind(
 -- External monitor brightness
 
 hl.bind(
-    "ALT + UP",
+    mainMod .. " + UP",
     exec("ddcutil --bus 4 setvcp 10 + 10"),
     { repeating = true }
 )
 
 hl.bind(
-    "ALT + DOWN",
+    mainMod .. " + DOWN",
     exec("ddcutil --bus 4 setvcp 10 - 10"),
     { repeating = true }
 )
@@ -152,7 +162,7 @@ hl.bind(
 local shader = "/home/helipop/.config/hypr/shaders/extra_dim.frag"
 
 hl.bind(
-    "ALT + SHIFT + DOWN",
+    mainMod .. " + SHIFT + DOWN",
     function()
         hl.config({
             decoration = {
@@ -163,7 +173,7 @@ hl.bind(
 )
 
 hl.bind(
-    "ALT + SHIFT + UP",
+    mainMod .. " + SHIFT + UP",
     function()
         hl.config({
             decoration = {

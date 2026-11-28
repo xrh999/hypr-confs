@@ -1,0 +1,249 @@
+YES. Your current config is actually quite interesting because you've got a fairly extensive **Hyprland scrolling-layout workflow** built around `SUPER` (your `mainMod`).
+
+I've mapped everything below, assuming a standard QWERTY keyboard.
+
+# **1. Your keyboard layout**
+
+Legend: Labels show the action triggered by the key. Modifier combinations are listed underneath each key.
+
+**Number row**
+
+**1**
+
+**SUPER**
+
+1
+
+**2**
+
+**SUPER**
+
+2
+
+**3**
+
+**SUPER**
+
+3
+
+**4**
+
+**SUPER**
+
+4
+
+**5**
+
+**SUPER**
+
+5
+
+**6**
+
+**SUPER**
+
+6
+
+**7**
+
+**SUPER**
+
+7
+
+**8**
+
+**SUPER**
+
+8
+
+**9**
+
+**SUPER**
+
+9
+
+**0**
+
+**SUPER**
+
+10
+
+SUPER: Switch workspace · SUPER + SHIFT: Move window to workspace
+
+**QWERTY row**
+
+**Q**\
+TerminalSUPER
+
+**W**\
+—
+
+**E**\
+ExitSHIFT
+
+**R**\
+—
+
+**T**\
+—
+
+**Y**\
+—
+
+**U**\
+—
+
+**I**\
+—
+
+**O**\
+CenterSUPER
+
+**P**\
+PseudoSUPER
+
+**Home row**
+
+**A**\
+—
+
+**S**\
+Special WSALT
+
+**D**\
+—
+
+**F**\
+File manager
+
+**G**\
+—
+
+**H**\
+Column ←SUPER
+
+**J**\
+Focus ↓SUPER
+
+**K**\
+Focus ↑SUPER
+
+**L**\
+Column →SUPER
+
+**Bottom letter row**
+
+**Z**\
+—
+
+**X**\
+—
+
+**C**\
+CloseSUPER
+
+**V**\
+FloatSUPER
+
+**B**\
+BrowserSUPER
+
+**N**\
+NotificationSHIFT
+
+**M**\
+ShutdownSUPER
+
+**Spacebar**
+
+**SPACE**
+
+SUPER · Application launcher
+
+# **2. Additional modifier combinations**
+
+These are the mappings that share physical keys with your primary layer.
+
+| Key   | Combination   | Action                           |
+| ----- | ------------- | -------------------------------- |
+| H     | SUPER + SHIFT | Swap column left                 |
+| H     | SUPER + CTRL  | Consume/expel previous           |
+| H     | ALT + SHIFT   | Resize column smaller            |
+| J     | SUPER + SHIFT | Swap window down                 |
+| K     | SUPER + SHIFT | Swap window up                   |
+| L     | SUPER + SHIFT | Swap column right                |
+| L     | SUPER + CTRL  | Consume/expel next               |
+| L     | ALT + SHIFT   | Resize column larger             |
+| S     | ALT + SHIFT   | Move window to special workspace |
+| E     | SUPER + SHIFT | Exit Hyprland                    |
+| PRINT | SHIFT         | Screenshot active window         |
+| PRINT | SUPER + SHIFT | Screenshot region                |
+
+# **3. Arrow keys**
+
+**UP**
+
+SUPER
+
+Increase monitor brightness
+
+SUPER + SHIFT
+
+Disable software dimming
+
+**DOWN**
+
+SUPER
+
+Decrease monitor brightness
+
+SUPER + SHIFT
+
+Enable software dimming
+
+# **4. Dedicated keys**
+
+| Key                  | Action                   |
+| -------------------- | ------------------------ |
+| PRINT                | Screenshot entire output |
+| XF86AudioRaiseVolume | Volume +5%               |
+| XF86AudioLowerVolume | Volume -5%               |
+| XF86AudioMute        | Toggle audio mute        |
+| XF86AudioMicMute     | Toggle microphone mute   |
+| XF86AudioNext        | Next track               |
+| XF86AudioPrev        | Previous track           |
+| XF86AudioPlay        | Play/pause               |
+| XF86AudioPause       | Play/pause               |
+
+# **5. Mouse bindings**
+
+| Combination         | Action             |
+| ------------------- | ------------------ |
+| SUPER + Left click  | Drag window        |
+| SUPER + Right click | Resize window      |
+| SUPER + Scroll down | Next workspace     |
+| SUPER + Scroll up   | Previous workspace |
+
+# **6. A few observations**
+
+Looking at your mappings, I noticed some things:
+
+- **HJKL is your main navigation layer.** H/L navigate columns, J/K navigate vertically.
+- **SHIFT generally means manipulation.** Swapping windows/columns rather than just navigating.
+- **CTRL handles structural changes.** Consume/expel.
+- **ALT + SHIFT handles resizing.**
+- **O is a useful standalone layout operation** for centering the current column.
+
+You also have quite a lot of unused keys:
+
+
+
+Available
+
+&#x20;A, D, G, R, T, U, W, Y, Z, X
+
+
+
+And some available modifier combinations on keys you've already mapped.
+
+One thing I'd consider: keeping this as a visual reference in your dotfiles, perhaps `~/.config/hypr/keybinds.md`. It would be useful when you eventually expand your setup without accidentally creating conflicting bindings.
