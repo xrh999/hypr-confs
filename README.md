@@ -1,5 +1,5 @@
 # Take note:
-My wallpaper is from [Fedora 43](https://fedoraproject.org/wiki/Wallpapers#Fedora_43), placed in ~/Wallpapers/Wocket.png
+My wallpaper is from [Fedora 43](https://fedoraproject.org/wiki/Wallpapers#Fedora_43), placed in ~/Pictures/Wocket.png
 
 To replace it to your wallpaper, look for the relevant variables in both hypr/hyprlock.conf and hyprpaper.conf
 

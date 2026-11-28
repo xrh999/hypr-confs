@@ -8,21 +8,24 @@ hl.config({
         col = {
             active_border = {
                 colors = {
-                    "rgba(EB7447ff)",
-                    "rgba(D9853Fff)",
+                    "rgba(45818CBF)",
                 },
-                angle = 270,
             },
 
-            inactive_border = "rgba(5A2E2Eff)",
+            inactive_border = "rgba(3A5160FF)",
         },
 
         resize_on_border = true,
         allow_tearing    = false,
 
-        layout = "dwindle",
+        layout = "scrolling",
     },
 
+
+    scrolling = {
+        column_width = 0.95,
+        explicit_column_widths = "0.333, 0.5, 0.65, 0.80, 0.95, 1.0",
+    },
 
     decoration = {
         rounding       = 10,
@@ -49,16 +52,6 @@ hl.config({
 
     animations = {
         enabled = true,
-    },
-
-
-    dwindle = {
-        preserve_split = true,
-    },
-
-
-    master = {
-        new_status = "master",
     },
 
 
@@ -89,3 +82,4 @@ hl.config({
         inactive_timeout = 0,
     },
 })
+

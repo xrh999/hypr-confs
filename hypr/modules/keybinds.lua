@@ -26,42 +26,44 @@ hl.bind(mainMod .. " + B", exec(programs.browser))
 
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 
--- Dwindle: toggle split
--- Moved from SUPER + S to SUPER + J to avoid
--- conflicting with the scratchpad binding.
-
-hl.bind(mainMod .. " + E", hl.dsp.layout("togglesplit"))
-
-
 -- Screenshots
 
 hl.bind("PRINT", exec("hyprshot -m output"))
 hl.bind("SHIFT + PRINT", exec("hyprshot -m window"))
-hl.bind("SHIFT + ALT + PRINT", exec("hyprshot -m region"))
+hl.bind(mainMod .. " + SHIFT + PRINT", exec("hyprshot -m region"))
 
+-- Scrolling layout
 
--- Lock screen
+-- Navigate columns
+hl.bind(mainMod .. " + L", hl.dsp.layout("move +col"))
+hl.bind(mainMod .. " + H", hl.dsp.layout("move -col"))
 
-hl.bind("SUPER + SHIFT + L", exec("hyprlock"))
+-- Navigate windows vertically
+hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "u" }))
+hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "d" }))
 
+-- Swap individual windows vertically
+hl.bind(mainMod .. " + SHIFT + K",
+    hl.dsp.window.swap({ direction = "u" }))
+hl.bind(mainMod .. " + SHIFT + J",
+    hl.dsp.window.swap({ direction = "d" }))
 
--- Move focus with mainMod + HJKL
+-- Swap columns
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.layout("swapcol l"))
 
-hl.bind(mainMod .. " + H", hl.dsp.focus({
-    direction = "left",
-}))
+-- Resize columns
+hl.bind("ALT + SHIFT + L", hl.dsp.layout("colresize +conf"))
+hl.bind("ALT + SHIFT + H", hl.dsp.layout("colresize -conf"))
 
-hl.bind(mainMod .. " + J", hl.dsp.focus({
-    direction = "down",
-}))
+-- Center current column
+hl.bind(mainMod .. " + O", hl.dsp.layout("center"))
 
-hl.bind(mainMod .. " + K", hl.dsp.focus({
-    direction = "up",
-}))
-
-hl.bind(mainMod .. " + L", hl.dsp.focus({
-    direction = "right",
-}))
+-- Consume / expel windows
+hl.bind(mainMod .. " + CTRL + H",
+    hl.dsp.layout("consume_or_expel prev"))
+hl.bind(mainMod .. " + CTRL + L",
+    hl.dsp.layout("consume_or_expel next"))
 
 
 -- Switch workspaces with mainMod + [0-9]
@@ -95,11 +97,8 @@ hl.bind(
 
 hl.bind(
     mainMod .. " + SHIFT + S",
-    hl.dsp.window.move({
-        workspace = "special:magic",
-    })
+    hl.dsp.window.move({ workspace = "special:magic" })
 )
-
 
 -- Scroll through existing workspaces
 

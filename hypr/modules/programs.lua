@@ -1,7 +1,7 @@
 return {
     terminal = "kitty",
-    fileManager = "nautilus",
+    fileManager = "dolphin",
     -- window, drun, run, ssh
     menu = "rofi -show drun",
-    browser = "Helium",
+    browser = "zen",
 }

@@ -28,6 +28,19 @@ hl.config({
 })
 
 hl.config({
+  env = {
+    "QT_QPA_PLATFORMTHEME,qt6ct",
+    "GTK_THEME,Adwaita-dark",
+  },
+})
+
+hl.config({
+	exec = {
+		    "gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'",
+	    }
+    })
+
+hl.config({
     layers = {
         allow_new_top_layers_over_existing_fullscreen = true,
     },
