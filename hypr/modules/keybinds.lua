@@ -7,7 +7,6 @@ local function exec(command)
 end
 
 -- Shutdown/logout menu
-hl.bind(mainMod .. " + M", exec("hyprshutdown"))
 hl.bind(mainMod .. " + SHIFT + E", exec("lua ~/.config/hypr/scripts/powermenu.lua"), { description = "Exit Hyprland" })
 
 -- Applications
