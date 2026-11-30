@@ -8,7 +8,7 @@ hl.config({
         col = {
             active_border = {
                 colors = {
-                    "rgba(45818CBF)",
+                    "rgba(45818CDF)",
                 },
             },
 
@@ -25,6 +25,7 @@ hl.config({
     scrolling = {
         column_width = 0.95,
         explicit_column_widths = "0.333, 0.5, 0.65, 0.80, 0.95, 1.0",
+        focus_fit_method = 0,
     },
 
     decoration = {

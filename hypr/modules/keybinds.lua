@@ -20,6 +20,7 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({
 hl.bind(mainMod .. " + SHIFT + N", exec("swaync-client -t"))
 hl.bind(mainMod .. " + SPACE", exec(programs.menu))
 hl.bind(mainMod .. " + B", exec(programs.browser))
+hl.bind(mainMod ..  " + ALT + N", exec('xdg-open "https://google.com"'))
 
 -- Window management
 

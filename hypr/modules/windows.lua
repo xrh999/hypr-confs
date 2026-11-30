@@ -90,3 +90,8 @@ hl.window_rule({
 
     no_focus = true,
 })
+
+-- Window rules to float, resize, and center Little Zen
+hl.window_rule({ "float", "class:^(zen)$, initialTitle:^(Little Zen)$" })
+hl.window_rule({ "size 900 650", "class:^(zen)$, initialTitle:^(Little Zen)$" })
+hl.window_rule({ "center", "class:^(zen)$, initialTitle:^(Little Zen)$" })
