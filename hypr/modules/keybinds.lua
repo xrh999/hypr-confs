@@ -21,6 +21,7 @@ hl.bind(mainMod .. " + SHIFT + N", exec("swaync-client -t"))
 hl.bind(mainMod .. " + SPACE", exec(programs.menu))
 hl.bind(mainMod .. " + B", exec(programs.browser))
 hl.bind(mainMod ..  " + ALT + N", exec('xdg-open "https://google.com"'))
+hl.bind(mainMod ..  " + M", exec('xdg-open "https://spotify.com"'))
 
 -- Window management
 

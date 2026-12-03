@@ -9,8 +9,7 @@ local options = {
         label = "Shut down",
         icon = "system-shutdown",
         command = "hyprshutdown -t 'Shutting down...' --post-cmd 'shutdown -P 0'",
-        text = "'Are you sure you want to shut me down?' "
-    },
+        text = "'Are you sure you want to shut me down?' " },
     {
         label = "Restart",
         icon = "system-reboot",
